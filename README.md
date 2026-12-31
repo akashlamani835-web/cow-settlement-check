@@ -56,4 +56,3 @@ Each test damages a copy of the real sample in one way, such as one unit less th
 - Fees, solver rewards and scores are not checked.
 - Ethereum mainnet only.
 
-Written with Claude Code.
